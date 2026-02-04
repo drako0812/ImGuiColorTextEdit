@@ -34,3 +34,9 @@ TextEditor.cpp.bak
 *.bak
 Save/TextEditor.h
 Save/TextEditor.cpp
+
+# dracon artifacts
+.vs/
+x64/
+ImGuiColorTextEdit.sln
+ImGuiColorTextEdit.vcxproj.user
